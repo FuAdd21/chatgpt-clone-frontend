@@ -8,7 +8,7 @@ import './index.css';
 
 const API_BASE_URL = window.location.hostname === 'localhost'
   ? 'http://localhost:3888/api'
-  : 'https://chatgpt-clone-backend-ircb.onrender.com/';
+  : 'https://chatgpt-clone-backend-ircb.onrender.com';
 
 function App() {
   const [conversations, setConversations] = useState([]);
