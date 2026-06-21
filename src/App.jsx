@@ -6,9 +6,9 @@ import MessageList from './components/MessageList/MessageList';
 import ChatInput from './components/ChatInput/ChatInput';
 import './index.css';
 
-const API_BASE_URL = window.location.hostname === 'localhost'
-  ? 'http://localhost:3888/api'
-  : 'https://chatgpt-clone-backend-ircb.onrender.com';
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ||
+  'https://chatgpt-clone-backend-ircb.onrender.com/api';
 
 function App() {
   const [conversations, setConversations] = useState([]);
